@@ -27,7 +27,6 @@ A related paper is [Do FOMC statements change the factor structure of returns?](
 
 ## Status
 
-- Design: in progress
 - Code: not yet in this repository
 - Results: none yet
 
